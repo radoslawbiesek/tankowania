@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+.DS_Store
+xcuserdata/
+iosApp/*.xcodeproj/
+iosApp/iosApp/Info.plist
+# Prywatne dane: repo jest publiczne
+*.csv
